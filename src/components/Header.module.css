@@ -4,7 +4,7 @@
     align-items: center;
     height: 56px;
     padding: 0 1rem;
-    background: #0095ff;
+    background: #1B8C3E;
     color: white;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
     z-index: 100;
@@ -38,7 +38,7 @@
 .avatar {
     width: 32px;
     height: 32px;
-    background: #ffcc00;
+    background: #2ecc71;
     border-radius: 50%;
     display: flex;
     align-items: center;
@@ -46,3 +46,9 @@
     font-size: 0.8rem;
     font-weight: bold;
 }
+.right { display: flex; align-items: center; gap: 1rem; }
+.userName { font-size: 0.9rem; opacity: 0.9; }
+.logoutBtn { background: rgba(255,255,255,0.15); border: 1px solid rgba(255,255,255,0.3);
+color: white; padding: 0.4rem 0.8rem; border-radius: 6px; cursor: pointer;
+font-size: 0.85rem; transition: background 0.2s; }
+.logoutBtn:hover { background: rgba(255,255,255,0.25); }
