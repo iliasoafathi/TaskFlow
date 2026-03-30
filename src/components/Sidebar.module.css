@@ -27,6 +27,11 @@
 
 .list {
     list-style: none;
+<<<<<<< HEAD
+=======
+    padding: 0;
+    margin: 0;
+>>>>>>> 2716f7d (tp_3)
 }
 
 .item {
@@ -36,15 +41,63 @@
     cursor: pointer;
     transition: background 0.2s;
     font-size: 0.95rem;
+<<<<<<< HEAD
+=======
+    text-decoration: none;
+    color: inherit;
+    justify-content: space-between;
+>>>>>>> 2716f7d (tp_3)
 }
 
 .item:hover {
     background: #f5f5f5;
 }
 
+<<<<<<< HEAD
+=======
+.active {
+    background: #e6f4ea;
+    color: #137333;
+    font-weight: 600;
+}
+
+.projectInfo {
+    display: flex;
+    align-items: center;
+    flex: 1;
+}
+
+>>>>>>> 2716f7d (tp_3)
 .dot {
     width: 10px;
     height: 10px;
     border-radius: 50%;
     margin-right: 12px;
+<<<<<<< HEAD
+=======
+}
+
+.actions {
+    display: none;
+    gap: 0.5rem;
+}
+
+.item:hover .actions {
+    display: flex;
+}
+
+.actionBtn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 0.85rem;
+    color: #888;
+    padding: 0.2rem;
+    border-radius: 4px;
+}
+
+.actionBtn:hover {
+    background: #e0e0e0;
+    color: #333;
+>>>>>>> 2716f7d (tp_3)
 }
