@@ -1,54 +1,4 @@
 {
-<<<<<<< HEAD
-    "projects": [
-        {
-            "id": "1",
-            "name": "Site E-commerce",
-            "color": "#e74c3c"
-        },
-        {
-            "id": "2",
-            "name": "App Mobile",
-            "color": "#3498db"
-        },
-        {
-            "id": "3",
-            "name": "API Backend",
-            "color": "#2ecc71"
-        }
-    ],
-    "columns": [
-        {
-            "id": "todo",
-            "title": "À Faire",
-            "tasks": [
-                "Maquettes UI",
-                "Specs techniques"
-            ]
-        },
-        {
-            "id": "progress",
-            "title": "En Cours",
-            "tasks": [
-                "API Auth",
-                "Page Login"
-            ]
-        },
-        {
-            "id": "done",
-            "title": "Terminé",
-            "tasks": [
-                "Setup projet",
-                "Config ESLint"
-            ]
-        }
-    ],
-    "users": [
-    { "id": "1", "email": "admin@taskflow.com", "password": "admin123", "name": "Admin" },
-    { "id": "2", "email": "ali@taskflow.com", "password": "ali123", "name": "Ali" },
-    { "id": "3", "email": "sara@taskflow.com", "password": "sara123", "name": "Sara" }
-    ]
-=======
   "projects": [
     {
       "id": "1",
@@ -73,6 +23,56 @@
     {
       "id": "3b7d",
       "name": "projet edited",
+      "color": "#3498db"
+    },
+    {
+      "id": "c6e6",
+      "name": "aa",
+      "color": "#3498db"
+    },
+    {
+      "id": "7532",
+      "name": ";,edced",
+      "color": "#3498db"
+    },
+    {
+      "id": "606c",
+      "name": "jyjuj",
+      "color": "#3498db"
+    },
+    {
+      "id": "c611",
+      "name": "htyh",
+      "color": "#3498db"
+    },
+    {
+      "id": "4cbc",
+      "name": "jthg",
+      "color": "#3498db"
+    },
+    {
+      "id": "417b",
+      "name": "jj",
+      "color": "#3498db"
+    },
+    {
+      "id": "847b",
+      "name": "jkhkj",
+      "color": "#3498db"
+    },
+    {
+      "id": "dcca",
+      "name": "jgjgj",
+      "color": "#3498db"
+    },
+    {
+      "id": "44fd",
+      "name": "jhgjhhhh",
+      "color": "#3498db"
+    },
+    {
+      "id": "bdeb",
+      "name": "iiiii",
       "color": "#3498db"
     }
   ],
@@ -123,5 +123,4 @@
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
->>>>>>> 2716f7d (tp_3)
 }

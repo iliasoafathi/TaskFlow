@@ -1,28 +1,20 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
-<<<<<<< HEAD
-import './index.css'
-import { AuthProvider } from './features/auth/AuthContext';
-
-=======
 import { BrowserRouter } from 'react-router-dom';
+import { Provider } from 'react-redux';
+import { store } from './store';
+import SyncAuthToken from './components/SyncAuthToken';
+import 'bootstrap/dist/css/bootstrap.min.css';
 import './index.css'
-import { AuthProvider } from './features/auth/AuthContext';
->>>>>>> 2716f7d (tp_3)
 import App from './App.tsx'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-<<<<<<< HEAD
-  <AuthProvider>
-<App />
-</AuthProvider>
-=======
     <BrowserRouter>
-      <AuthProvider>
+      <Provider store={store}>
+        <SyncAuthToken />
         <App />
-      </AuthProvider>
+      </Provider>
     </BrowserRouter>
->>>>>>> 2716f7d (tp_3)
   </StrictMode>,
 )
